@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/yash23082007/leetcode/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/yash23082007/leetcode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/yash23082007/leetcode/tree/master/0203-remove-linked-list-elements) |
+| [0328-odd-even-linked-list](https://github.com/yash23082007/leetcode/tree/master/0328-odd-even-linked-list) |
 | [0705-design-hashset](https://github.com/yash23082007/leetcode/tree/master/0705-design-hashset) |
 | [1019-next-greater-node-in-linked-list](https://github.com/yash23082007/leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 ## Design
