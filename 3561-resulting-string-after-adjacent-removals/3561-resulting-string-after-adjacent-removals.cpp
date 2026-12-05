@@ -1,19 +1,16 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
+        string ans;
 
         for (char c : s) {
-            if (!st.empty()) {
-                int d = abs(st.back() - c);
-                if (d == 1 || d == 25) {
-                    st.pop_back();
-                    continue;
-                }
-            }
-            st.push_back(c);
+            if (!ans.empty() &&
+                (abs(ans.back() -c) == 1 || abs(ans.back() - c) == 25))
+                ans.pop_back();
+            else
+                ans.push_back(c);
         }
 
-        return st;
+        return ans;
     }
 };
