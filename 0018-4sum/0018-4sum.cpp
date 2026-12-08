@@ -57,6 +57,7 @@ public:
 
                         p++;
                         q--;
+                        
 
                         while(p<q &&
                               nums[p]==nums[p-1])
